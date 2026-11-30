@@ -6,7 +6,7 @@
 
 **A terminal-first Visual Novel library manager, gameplay tracker, and GitHub cloud synchronizer.**
 
-t is designed for programmers and geeks who play visual novel games. They prefer staying in the terminal without running bulky Electron or heavy GUI managers in the background.
+It is designed for programmers and geeks who play visual novel games. They prefer staying in the terminal without running bulky Electron or heavy GUI managers in the background.
 
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](LICENSE)
 [![CI](https://github.com/biyuehu/vn-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/biyuehu/vn-cli/actions/workflows/ci.yml)
