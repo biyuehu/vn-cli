@@ -127,10 +127,18 @@ code {
   padding-right: 4px;
 }
 
+pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
 pre code {
   display: block;
   padding: 8px;
   margin-bottom: 2em;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
 }
 
 p.caption {
