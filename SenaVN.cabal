@@ -43,7 +43,7 @@ common shared-properties
     prettyprinter-ansi-terminal,
     process,
     random,
-    req,
+    req < 4,
     sqlite-simple,
     temporary,
     text,
